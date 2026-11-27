@@ -1,0 +1,2 @@
+<%@ page contentType="text/html;charset=UTF-8" %><%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<!DOCTYPE html><html><head><title>Booking result</title><link rel="stylesheet" href="${pageContext.request.contextPath}/assets/style.css"></head><body><jsp:include page="header.jsp"/><main class="card"><h2>Booking result</h2><p class="success">${message}</p><a class="button" href="${pageContext.request.contextPath}/bookings">My bookings</a></main></body></html>
