@@ -1,1 +1,334 @@
 *{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f4f6fa;color:#202735}.nav{display:flex;justify-content:space-between;padding:18px 7%;background:#552b35;color:white}.nav a{color:white;text-decoration:none;margin-left:18px}.brand{font-size:24px;font-weight:bold}.hero{text-align:center;padding:100px 20px;background:#e9edf5}.hero h1{font-size:42px}.container{max-width:1100px;margin:35px auto;padding:0 20px}.card{max-width:470px;margin:45px auto;padding:30px;background:white;border-radius:12px}label{display:block;margin:14px 0;font-weight:600}input{padding:10px;border:1px solid #ccd2dc;border-radius:6px;margin-top:7px}label input{display:block;width:100%}button,.button{display:inline-block;background:#7a3445;color:white;border:0;border-radius:6px;padding:11px 18px;text-decoration:none;cursor:pointer}.search{display:flex;gap:12px;align-items:end;flex-wrap:wrap;background:white;padding:18px}.search label{flex:1;min-width:150px;margin:0}.search button{height:42px}table{width:100%;border-collapse:collapse;background:white;margin-top:20px}th,td{padding:12px;border-bottom:1px solid #e5e8ef;text-align:left}th{background:#eef1f6}td form{display:flex;gap:5px}td input{width:70px}.error{color:#a11;background:#fff0ef;padding:10px}.success{color:#176b3b;background:#eaf8ef;padding:12px}.note,footer{color:#7b8492;text-align:center;padding:25px}
+
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    min-height: 480px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+    background:
+        linear-gradient(90deg, rgba(9, 25, 50, .92), rgba(9, 25, 50, .35)),
+        url('https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=1600')
+        center/cover no-repeat;
+    color: white;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+}
+
+.hero-tag {
+    color: #fbbf24;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin: 22px 0;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e2e8f0;
+    max-width: 490px;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 15px 28px;
+    background: #f97316;
+    color: white;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.hero-button:hover {
+    background: #ea580c;
+    transform: translateY(-3px);
+}
+
+/* Search */
+.search-section {
+    max-width: 1150px;
+    margin: -55px auto 70px;
+    position: relative;
+    z-index: 5;
+    padding: 35px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 15px 45px rgba(0,0,0,.09);
+}
+
+.search-heading {
+    margin-bottom: 25px;
+}
+
+.search-heading h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.search-heading p,
+.section-heading p {
+    color: #64748b;
+}
+
+.search-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr auto;
+    gap: 15px;
+    align-items: end;
+}
+
+.search-field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.search-field label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #64748b;
+}
+
+.search-field input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-field input:focus {
+    border-color: #f97316;
+}
+
+.search-button {
+    border: none;
+    padding: 15px 22px;
+    border-radius: 8px;
+    background: #f97316;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.search-button:hover {
+    background: #ea580c;
+}
+
+/* Section Heading */
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading span {
+    color: #f97316;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+/* Benefits */
+.benefits-section,
+.routes-section {
+    padding: 55px 9%;
+}
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.benefit-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 14px;
+    text-align: center;
+    border: 1px solid #e2e8f0;
+    transition: .3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,.07);
+}
+
+.benefit-icon {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.benefit-card h3 {
+    margin-bottom: 12px;
+}
+
+.benefit-card p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* Destinations */
+.routes-section {
+    background: #f1f5f9;
+}
+
+.routes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.route-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+}
+
+.route-image {
+    height: 210px;
+    background-size: cover;
+    background-position: center;
+}
+
+.route-mumbai {
+    background-image: url('https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=700');
+}
+
+.route-pune {
+    background-image: url('https://images.unsplash.com/photo-1595658658481-d53d3f999875?w=700');
+}
+
+.route-goa {
+    background-image: url('https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=700');
+}
+
+.route-info {
+    padding: 22px;
+}
+
+.route-info h3 {
+    margin-bottom: 8px;
+}
+
+.route-info p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* CTA */
+.cta-section {
+    text-align: center;
+    padding: 75px 20px;
+    background: #172554;
+    color: white;
+}
+
+.cta-section h2 {
+    font-size: 34px;
+}
+
+.cta-section p {
+    color: #cbd5e1;
+    margin-top: 12px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 35px 20px;
+    background: #0f172a;
+    color: white;
+}
+
+.footer h2 {
+    color: #f97316;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #cbd5e1;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 400px;
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .search-section {
+        margin: 25px 15px 40px;
+        padding: 22px;
+    }
+
+    .search-box {
+        grid-template-columns: 1fr;
+    }
+
+    .benefit-grid,
+    .routes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .benefits-section,
+    .routes-section {
+        padding: 45px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .cta-section h2 {
+        font-size: 27px;
+    }
+}
+
